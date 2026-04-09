@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+    margin: 0;
+    font-family: "Inter",sans-serif;
+    background-color: whitesmoke;
+}
+ section{
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    width: 360px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 10 solid black;
+    background-color: white;
+}
+    
+div input{
+    width: 90%;
+    height: 40px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: larger;
+    background-color: white;
+}
+div input:hover{
+    border: 3px solid  rgb(1, 156, 1);
+}
+div h2{
+    margin-bottom: 20px;
+    padding:30px;
+    background-color: rgb(1, 156, 1);
+    border-radius: 5px;
+    color: #eef2ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+button{
+    width: 90%;
+    height: 40px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: rgb(1, 156, 1);
+    border-radius: 5px;
+    color: #eef2ff;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+p{
+    padding: 20px;
+    font-size: 20px;
+}
+.h{  width: 60%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: rgb(1, 156, 1);
+    border-radius: 5px;
+    color: #eef2ff;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+
+</style>
+<body>
+    <section>
+    <div>
+        <h2>Subtraction</h2>
+    <input id="num1" type="number" placeholder="Enter number 1">
+    <input id="num2" type="number"  placeholder="Enter number 2">
+    <button onclick="subtract()">SUBTRACT</button>
+    <p id="result">Result</p>   
+<a href="index.html"><button class="h">Back to Dashboard</button></a> </div>
+    </section>
+    
+</body>
+<script>
+    function subtract(){
+    var box1=document.getElementById("num1")
+    var box2=document.getElementById("num2")
+    
+        var total=Number(box1.value)- Number(box2.value)
+        var sum=document.getElementById("result")
+        sum.textContent=total        
+    }
+</script>
+</html>
